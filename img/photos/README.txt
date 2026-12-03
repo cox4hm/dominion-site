@@ -8,8 +8,8 @@ then run  python build.py  and the stock photo is swapped out everywhere it appe
   rsheet.jpg       now: Clinic corridor with a seamless sheet floor and waiting benches
   tile.jpg         now: Long lobby with large-format polished tile and tall windows
   hardwood.jpg     now: Long room with a light hardwood floor and windows down one side
-  athletic.jpg     now: Gymnasium with a hardwood court and a basketball hoop
-  gym.jpg          now: Empty gymnasium with a hardwood court, hoop and doors
+  athletic.jpg     now: Wood-paneled sports hall with a hardwood court and goals
+  gym.jpg          now: Indoor arena with a sports floor, court markings and red seating
   lounge.jpg       now: Bright lounge with soft seating and a light floor
   classroom.jpg    now: Empty classroom with desks on a polished floor
   hallway.jpg      now: Clean white corridor with a light resilient floor
