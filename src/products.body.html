@@ -1,0 +1,186 @@
+<main id="main">
+  <section class="page-hero has-photo">
+    <div class="hero-photo" aria-hidden="true">{{photo:corridor|hero}}</div>
+    <div class="wrap">
+      <p class="kicker" data-reveal>Products &amp; services</p>
+      <h1>Every commercial floor, furnished and installed by one team.</h1>
+      <p class="lede">We partner with general contractors, facility managers and business owners to deliver flooring that
+        combines durability, performance and a professional look, on projects of any size or complexity.</p>
+    </div>
+  </section>
+
+  <div class="subnav" id="subnav">
+    <div class="wrap">
+      <nav aria-label="On this page">
+        <a href="#finder">Floor finder</a><a href="#carpet">Carpet</a><a href="#resilient-tile">Resilient tile</a><a href="#resilient-sheet">Resilient sheet</a>
+        <a href="#tile">Ceramic &amp; porcelain</a><a href="#hardwood">Hardwood</a><a href="#athletic">Athletic</a>
+        <a href="#services">Services</a><a href="#showroom">Showroom</a>
+      </nav>
+    </div>
+  </div>
+
+  <section class="finder section" id="finder" aria-labelledby="finder-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>Floor finder</p><h2 id="finder-h">Not sure which floor? Answer five questions.</h2></div>
+        <p>Tell us about the space and we'll point you to the materials that usually fit. It's a starting point: a project
+          manager confirms the choice after seeing the space and the plans.</p>
+      </div>
+      <div class="finder-grid">
+        <form class="finder-qs" id="finder-form" aria-label="About your space">
+          <fieldset><legend><span><b>1</b></span>What's the space?</legend>
+            <div class="opts">
+              <label><input type="radio" name="space" value="office"><span>Office or corporate</span></label>
+              <label><input type="radio" name="space" value="school"><span>School or university</span></label>
+              <label><input type="radio" name="space" value="health"><span>Hospital or clinic</span></label>
+              <label><input type="radio" name="space" value="wet"><span>Restroom, kitchen or lobby</span></label>
+              <label><input type="radio" name="space" value="gym"><span>Gym, court or therapy room</span></label>
+              <label><input type="radio" name="space" value="hotel"><span>Hotel or hospitality</span></label>
+              <label><input type="radio" name="space" value="retail"><span>Retail or break room</span></label>
+            </div></fieldset>
+          <fieldset><legend><span><b>2</b></span>What crosses it every day?</legend>
+            <div class="opts">
+              <label><input type="radio" name="traffic" value="light"><span>Light foot traffic</span></label>
+              <label><input type="radio" name="traffic" value="heavy"><span>Heavy foot traffic</span></label>
+              <label><input type="radio" name="traffic" value="rolling"><span>Carts, beds or rolling loads</span></label>
+            </div></fieldset>
+          <fieldset><legend><span><b>3</b></span>What matters most?</legend>
+            <div class="opts">
+              <label><input type="radio" name="priority" value="clean"><span>Easy to clean and keep hygienic</span></label>
+              <label><input type="radio" name="priority" value="quiet"><span>Quiet and comfortable underfoot</span></label>
+              <label><input type="radio" name="priority" value="look"><span>A natural, high-end look</span></label>
+              <label><input type="radio" name="priority" value="upkeep"><span>Low upkeep for years</span></label>
+            </div></fieldset>
+          <fieldset><legend><span><b>4</b></span>How wet does it get?</legend>
+            <div class="opts">
+              <label><input type="radio" name="water" value="dry"><span>Stays dry</span></label>
+              <label><input type="radio" name="water" value="spills"><span>Occasional spills</span></label>
+              <label><input type="radio" name="water" value="wet"><span>Regularly wet</span></label>
+            </div></fieldset>
+          <fieldset><legend><span><b>5</b></span>What's the job?</legend>
+            <div class="opts">
+              <label><input type="radio" name="job" value="new"><span>A new building</span></label>
+              <label><input type="radio" name="job" value="replace"><span>Replacing an old floor</span></label>
+              <label><input type="radio" name="job" value="fix"><span>Fixing or refinishing what's there</span></label>
+            </div></fieldset>
+          <button type="reset" class="finder-reset">Start over</button>
+        </form>
+        <aside class="finder-result" id="finder-result" aria-live="polite">
+          <div class="finder-empty">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 8 112 60 60 112 8 60Z" fill="none" stroke="#de8a29" stroke-width="3"/>
+              <path d="M60 30 90 60 60 90 30 60Z" fill="#0f1f3a"/></svg>
+            <p>Pick an answer and your match appears here. Every answer sharpens it.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap materials-list">
+    <section class="material" data-reveal id="carpet" aria-labelledby="carpet-h">
+      <div class="swatch big-swatch">{{photo:carpet|wide}}{{swatch:carpet}}<span class="chip">Carpet tile, quarter-turn</span></div>
+      <div>
+        <h2 id="carpet-h">Carpet</h2>
+        <p>Expert installation of both broadloom carpet and carpet tile across a wide range of commercial environments.
+          Whether the project calls for a traditional layout or an intricate patterned design, our team delivers precise
+          installation and consistent results.</p>
+        <ul class="facts"><li>Broadloom and carpet tile</li><li>Custom patterns and layouts</li><li>Built for high-traffic spaces</li></ul>
+        <p class="best">Common in offices, schools, hotels and corporate spaces.</p>
+      </div>
+    </section>
+
+    <section class="material" data-reveal id="resilient-tile" aria-labelledby="rt-h">
+      <div class="swatch big-swatch">{{photo:rtile|wide}}{{swatch:resilient-tile}}<span class="chip">VCT, checkerboard</span></div>
+      <div>
+        <h2 id="rt-h">Resilient tile</h2>
+        <p>Extensive experience with vinyl composition tile (VCT) and luxury vinyl tile (LVT): flooring systems designed for
+          durability, easy maintenance and long-term performance in demanding commercial environments.</p>
+        <ul class="facts"><li>VCT and LVT</li><li>Custom layouts and inset patterns</li><li>Low maintenance</li></ul>
+        <p class="best">Common in schools, retail, corridors and break rooms.</p>
+      </div>
+    </section>
+
+    <section class="material" data-reveal id="resilient-sheet" aria-labelledby="rs-h">
+      <div class="swatch big-swatch">{{photo:rsheet|wide}}{{swatch:resilient-sheet}}<span class="chip">Sheet vinyl, heat-welded seam and cove base</span></div>
+      <div>
+        <h2 id="rs-h">Resilient sheet</h2>
+        <p>Sheet flooring for spaces where durability, hygiene and seamless finishes are essential. Proper substrate
+          preparation and careful installation deliver smooth, consistent surfaces that hold up under heavy use.</p>
+        <ul class="facts"><li>Seamless, hygienic surfaces</li><li>Substrate preparation included</li><li>Holds up to carts and traffic</li></ul>
+        <p class="best">Ideal for healthcare and education.</p>
+      </div>
+    </section>
+
+    <section class="material" data-reveal id="tile" aria-labelledby="tile-h">
+      <div class="swatch big-swatch">{{photo:tile|wide}}{{swatch:tile}}<span class="chip">Porcelain, running bond</span></div>
+      <div>
+        <h2 id="tile-h">Ceramic and porcelain tile</h2>
+        <p>High-quality installation for floors and walls, across a wide range of tile sizes and finishes, with clean
+          lines, precise placement and long-lasting results.</p>
+        <ul class="facts"><li>Floors and walls</li><li>Wide range of sizes and finishes</li><li>Precise grout lines</li></ul>
+        <p class="best">Common in restrooms, lobbies, kitchens and feature walls.</p>
+      </div>
+    </section>
+
+    <section class="material" data-reveal id="hardwood" aria-labelledby="wood-h">
+      <div class="swatch big-swatch">{{photo:hardwood|wide}}{{swatch:hardwood}}<span class="chip">Engineered hardwood</span></div>
+      <div>
+        <h2 id="wood-h">Hardwood</h2>
+        <p>A full range of hardwood flooring systems for new installations and renovation work, plus sanding and
+          refinishing to restore existing hardwood and extend its life.</p>
+        <ul class="facts"><li>Unfinished and prefinished</li><li>Engineered, floating and glue-down</li><li>Sanding and refinishing</li></ul>
+        <p class="best">Natural beauty with long-term value.</p>
+      </div>
+    </section>
+
+    <section class="material" data-reveal id="athletic" aria-labelledby="ath-h">
+      <div class="swatch big-swatch">{{photo:athletic|wide}}{{swatch:athletic}}<span class="chip">Sports maple, volleyball lines</span></div>
+      <div>
+        <h2 id="ath-h">Athletic</h2>
+        <p>Athletic flooring systems for healthcare, rehabilitation and fitness environments, chosen to support
+          performance, safety and durability, from therapy spaces to gym floors.</p>
+        <ul class="facts"><li>Gymnasiums and courts</li><li>Rehabilitation and therapy spaces</li><li>Training areas</li></ul>
+        <p class="best">Installed for JMU and UVA volleyball, ODU baseball and several public school systems.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="section dark" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>Services</p><h2 id="services-h">From bare slab to finished floor, and back for repairs.</h2></div>
+        <p>A great floor begins long before the first tile goes down, and good service continues long after.</p>
+      </div>
+      <div class="service-grid">
+        <article><h3>Installation</h3><p>Our installation team takes pride in doing the job right. We work closely with
+          contractors and project teams to keep everything moving from start to finish, with quality workmanship and
+          attention to detail.</p></article>
+        <article><h3>Preparation</h3><p>We evaluate and prepare each surface first, including demolition of the old
+          floor, leveling, patching and moisture control, so the new floor looks great and performs for years.</p></article>
+        <article><h3>Repair</h3><p>Wear, damage or problem areas in existing floors, from a spilled gallon of oil on
+          carpet to a hole through tile. We assess the issue and restore both appearance and performance.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="showroom" aria-labelledby="showroom-h">
+    <div class="wrap split">
+      <div class="card">
+        <p class="kicker" data-reveal>Our showroom</p>
+        <h3 id="showroom-h">Samples from more than 60 manufacturers.</h3>
+        <p class="big">60+</p>
+        <p>All types of flooring in one Norfolk showroom. Schedule a meeting and come see them for yourself, with someone
+          who has installed them.</p>
+        <address class="address">7400 Central Business Park Drive<br>Norfolk, Virginia 23513</address>
+        <a class="btn btn-navy" href="contact.html#quote">Schedule a visit <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+      <div class="card navy">
+        <p class="kicker" data-reveal>Not sure where to start?</p>
+        <h3>Send us the plans.</h3>
+        <p>Our project managers can recommend the commercial flooring best suited to your traffic, maintenance plan and
+          budget from an extensive library of products. For a first idea, try the <a href="#finder" style="color:var(--white)">floor finder</a>.</p>
+        <a class="btn btn-amber" href="contact.html#quote">Request a quote <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,66 @@
+<main id="main">
+  <section class="page-hero has-photo">
+    <div class="hero-photo" aria-hidden="true">{{photo:crew|hero}}</div>
+    <div class="wrap">
+      <p class="kicker" data-reveal>Careers</p>
+      <h1>Build the floors Hampton Roads walks on.</h1>
+      <p class="lede">We're a family-owned commercial flooring contractor that has worked across southeastern Virginia
+        since 1984. We're looking for skilled installers and dependable support staff.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:32px" aria-labelledby="openings-h">
+    <div class="wrap">
+      <h2 id="openings-h">Open positions</h2>
+      <ul class="openings" data-reveal>
+        <li><div><b>Carpet installer</b><small>Broadloom and carpet tile, commercial sites</small></div>
+          <a class="btn btn-navy" href="#apply" data-position="Carpet installer">Apply</a></li>
+        <li><div><b>Resilient and vinyl flooring installer</b><small>VCT, LVT and sheet vinyl</small></div>
+          <a class="btn btn-navy" href="#apply" data-position="Resilient/vinyl flooring installer">Apply</a></li>
+        <li><div><b>Tile installer</b><small>Ceramic and porcelain, floors and walls</small></div>
+          <a class="btn btn-navy" href="#apply" data-position="Tile installer">Apply</a></li>
+        <li><div><b>Hardwood flooring installer</b><small>Installation, sanding and refinishing</small></div>
+          <a class="btn btn-navy" href="#apply" data-position="Hardwood flooring installer">Apply</a></li>
+        <li><div><b>Warehouse</b><small>Receiving, staging and inventory</small></div>
+          <a class="btn btn-navy" href="#apply" data-position="Warehouse">Apply</a></li>
+        <li><div><b>Truck driver</b><small>Material delivery to job sites</small></div>
+          <a class="btn btn-navy" href="#apply" data-position="Truck driver">Apply</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark" id="apply" aria-labelledby="apply-h">
+    <div class="wrap quote">
+      <div>
+        <p class="kicker" data-reveal>Application</p>
+        <h2 id="apply-h">Apply in a few minutes.</h2>
+        <p class="lede" style="color:var(--silver-200);margin-top:20px">Tell us about yourself and your most recent job.
+          We'll be in touch about next steps.</p>
+        <ul class="contact-list">
+          <li><small>Questions about a position</small><a href="tel:7578551976">757-855-1976</a></li>
+          <li><small>Email</small><a href="mailto:receptionist@dominioncontract.com">receptionist@dominioncontract.com</a></li>
+        </ul>
+      </div>
+      <form class="qform demo-form" novalidate>
+        <div class="field full"><label for="a-pos">Position</label>
+          <select id="a-pos" name="position"><option>Carpet installer</option><option>Resilient/vinyl flooring installer</option>
+            <option>Tile installer</option><option>Hardwood flooring installer</option><option>Warehouse</option><option>Truck driver</option></select></div>
+        <div class="field"><label for="a-first">First name</label><input id="a-first" autocomplete="given-name" required></div>
+        <div class="field"><label for="a-last">Last name</label><input id="a-last" autocomplete="family-name" required></div>
+        <div class="field"><label for="a-email">Email</label><input id="a-email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="a-phone">Phone</label><input id="a-phone" type="tel" autocomplete="tel" required></div>
+        <div class="field full"><label for="a-addr">Address</label><input id="a-addr" autocomplete="street-address"></div>
+        <fieldset class="field full group"><legend>Education (highest level)</legend>
+          <div class="field"><label for="a-school">School</label><input id="a-school"></div>
+          <div class="field"><label for="a-degree">Degree or certificate</label><input id="a-degree"></div>
+        </fieldset>
+        <fieldset class="field full group"><legend>Most recent job</legend>
+          <div class="field"><label for="a-co">Company</label><input id="a-co" autocomplete="organization"></div>
+          <div class="field"><label for="a-title">Job title</label><input id="a-title" autocomplete="organization-title"></div>
+          <div class="field full"><label for="a-duties">What you did there</label><textarea id="a-duties"></textarea></div>
+        </fieldset>
+        <div class="form-foot"><button class="btn btn-amber" type="submit">Submit application</button></div>
+      </form>
+    </div>
+  </section>
+</main>

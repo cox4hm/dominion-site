@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Dominion Contract">
+  <polyline points="47,5 5,50 47,95" fill="none" stroke="#5B4A3E" stroke-width="5"/>
+  <polyline points="53,5 95,50 53,95" fill="none" stroke="#B9B2AA" stroke-width="5"/>
+  <rect x="31" y="31" width="38" height="38" transform="rotate(45 50 50)" fill="none" stroke="#DE8A29" stroke-width="7"/>
+</svg>

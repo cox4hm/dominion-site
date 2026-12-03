@@ -1,0 +1,116 @@
+<main id="main">
+  <section class="page-hero has-photo">
+    <div class="hero-photo" aria-hidden="true">{{photo:office|hero}}</div>
+    <div class="wrap">
+      <p class="kicker" data-reveal>Projects</p>
+      <h1>Floors across Hampton Roads, and the people who rely on them.</h1>
+      <p class="lede">Hospitals, classrooms, barracks, hotel lobbies and championship courts. Every project is completed
+        to industry requirements and specifications, whether it's for government, healthcare, schools or anything in
+        between.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:24px" aria-labelledby="featured-h">
+    <div class="wrap">
+      <h2 id="featured-h" class="visually-hidden">Featured projects</h2>
+      <div class="projects" data-reveal>
+        <article class="project">
+          <div class="photo">{{photo:gym}}<span class="rep" title="Stock photo standing in for the job photo">Representative photo</span></div>
+          <div class="project-info"><small>Athletic flooring</small><h3>James Madison University Volleyball</h3></div>
+        </article>
+        <article class="project">
+          <div class="photo">{{photo:lounge}}<span class="rep" title="Stock photo standing in for the job photo">Representative photo</span></div>
+          <div class="project-info"><small>Floating vinyl plank</small><h3>Westminster Canterbury on Chesapeake Bay</h3></div>
+        </article>
+        <article class="project">
+          <div class="photo">{{photo:classroom}}<span class="rep" title="Stock photo standing in for the job photo">Representative photo</span></div>
+          <div class="project-info"><small>Ceramic wall tile</small><h3>Norfolk Academy</h3></div>
+        </article>
+      </div>
+      <div class="projects" data-reveal style="margin-top:26px;grid-template-columns:1fr">
+        <article class="project" style="min-height:300px">
+          <div class="photo">{{photo:hallway|wide}}<span class="rep" title="Stock photo standing in for the job photo">Representative photo</span></div>
+          <div class="project-info"><small>Resilient flooring</small><h3>John B. Dey Elementary School</h3></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="clients" aria-labelledby="clients-h" style="background:var(--white)">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>Client list</p><h2 id="clients-h">Who we've floored.</h2></div>
+        <p>A selection of clients by market. Choose a market to narrow the list.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter clients by market">
+        <button type="button" data-filter="all" aria-pressed="true">All <span class="n"></span></button>
+        <button type="button" data-filter="health" aria-pressed="false">Healthcare <span class="n"></span></button>
+        <button type="button" data-filter="edu" aria-pressed="false">Schools &amp; universities <span class="n"></span></button>
+        <button type="button" data-filter="gov" aria-pressed="false">Government &amp; military <span class="n"></span></button>
+        <button type="button" data-filter="hosp" aria-pressed="false">Hospitality &amp; restaurants <span class="n"></span></button>
+        <button type="button" data-filter="corp" aria-pressed="false">Offices &amp; banks <span class="n"></span></button>
+        <button type="button" data-filter="ath" aria-pressed="false">Athletics <span class="n"></span></button>
+      </div>
+      <p class="visually-hidden" role="status" id="filter-status"></p>
+      <ul class="client-grid" id="client-grid">
+        <li data-m="health"><b>CHKD</b><span>Healthcare</span></li>
+        <li data-m="health"><b>Sentara</b><span>Healthcare</span></li>
+        <li data-m="health"><b>Riverside Regional Medical Center</b><span>Healthcare</span></li>
+        <li data-m="health"><b>Riverside Regional Medical Tower</b><span>Healthcare</span></li>
+        <li data-m="health"><b>Bon Secours</b><span>Healthcare</span></li>
+        <li data-m="health"><b>LifeNet</b><span>Healthcare</span></li>
+        <li data-m="health"><b>Southeastern Physical Therapy</b><span>Healthcare</span></li>
+        <li data-m="hosp"><b>Westminster Canterbury</b><span>Hospitality</span></li>
+        <li data-m="hosp"><b>Hilton Norfolk The Main</b><span>Hospitality</span></li>
+        <li data-m="hosp"><b>Hilton Garden Inn</b><span>Hospitality</span></li>
+        <li data-m="hosp"><b>Ocean Beach Club</b><span>Hospitality</span></li>
+        <li data-m="hosp"><b>Summer House Apartments</b><span>Hospitality</span></li>
+        <li data-m="hosp"><b>Bojangles</b><span>Restaurants</span></li>
+        <li data-m="hosp"><b>Crudo Nudo</b><span>Restaurants</span></li>
+        <li data-m="hosp"><b>Buffalo Wild Wings</b><span>Restaurants</span></li>
+        <li data-m="corp"><b>PNC Bank</b><span>Offices &amp; banks</span></li>
+        <li data-m="corp"><b>Navy Federal Credit Union</b><span>Offices &amp; banks</span></li>
+        <li data-m="corp"><b>168 Business Park Drive, Virginia Beach</b><span>Offices</span></li>
+        <li data-m="gov"><b>Military Sealift Command, Building X-132</b><span>Government</span></li>
+        <li data-m="gov"><b>JEB Little Creek, P777 Applied Instruction Facility</b><span>Military</span></li>
+        <li data-m="gov"><b>Dam Neck NGIS, Building 241</b><span>Military</span></li>
+        <li data-m="edu"><b>Norfolk Academy</b><span>K-12</span></li>
+        <li data-m="edu"><b>Floyd E. Kellam High School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Maury High School</b><span>K-12</span></li>
+        <li data-m="edu"><b>I.C. Norcom High School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Great Neck Middle School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Princess Anne Middle School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Crittenden Middle School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Thomas Jefferson Middle School</b><span>K-12</span></li>
+        <li data-m="edu"><b>John B. Dey Elementary School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Brighton Elementary School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Atlantic Shores Christian School</b><span>K-12</span></li>
+        <li data-m="edu"><b>Old Dominion University</b><span>University</span></li>
+        <li data-m="edu"><b>Norfolk State University</b><span>University</span></li>
+        <li data-m="edu"><b>Hampton University</b><span>University</span></li>
+        <li data-m="edu"><b>Virginia Wesleyan College</b><span>University</span></li>
+        <li data-m="edu"><b>Eastern Virginia Medical School</b><span>University</span></li>
+        <li data-m="ath"><b>University of Virginia Volleyball</b><span>Athletic flooring</span></li>
+        <li data-m="ath"><b>James Madison University Volleyball</b><span>Athletic flooring</span></li>
+        <li data-m="ath"><b>Old Dominion University Baseball</b><span>Athletic flooring</span></li>
+        <li data-m="ath"><b>Virginia Beach City Public Schools</b><span>Athletic flooring</span></li>
+        <li data-m="ath"><b>Chesapeake Public Schools</b><span>Athletic flooring</span></li>
+        <li data-m="ath"><b>Fairfax Public Schools</b><span>Athletic flooring</span></li>
+        <li data-m="ath"><b>Scott County Public Schools</b><span>Athletic flooring</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark" aria-labelledby="commit-h">
+    <div class="wrap split">
+      <div><p class="kicker" data-reveal>Our commitment</p><h2 id="commit-h">Installed to spec. Repaired when life happens.</h2></div>
+      <div>
+        <p><strong style="color:var(--white)">Installations.</strong> We install flooring for every type of location, completing
+          each project to industry requirements and specifications.</p>
+        <p><strong style="color:var(--white)">Repairs.</strong> Every floor takes a beating over its lifetime; that's the nature of
+          flooring. Whatever happened to it, we'll come out and make it look like new.</p>
+        <a class="btn btn-amber" href="contact.html#quote">Start a project <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
