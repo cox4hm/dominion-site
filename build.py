@@ -33,6 +33,9 @@ PAGES = [
     ("contact.html", "Contact", "Contact & Request a Quote | Dominion Contract",
      "Call 757-855-1976, email the office, visit the Norfolk showroom or request a quote for your commercial "
      "flooring project."),
+    ("prototype.html", None, "About This Prototype | Dominion Contract",
+     "Why this prototype of a new Dominion Contract website exists, how its floor finder decides, how it changed, "
+     "and what going live would take."),
     ("404.html", None, "Page not found | Dominion Contract", "This page doesn't exist."),
 ]
 
@@ -173,6 +176,12 @@ def build():
                 return photo(key, "100vw", eager=True)
             return photo(key, "100vw" if mode == "wide" else "(max-width: 700px) 100vw, 50vw")
         body = re.sub(r"\{\{photo:([\w|]+)\}\}", ph, body)
+        # {{n:pages}} and friends: counts taken from the build itself, for the "About this prototype" page
+        counts = {"pages": sum(1 for f, label, *_ in PAGES if label) + 1,   # menu pages plus the home page
+                  "photos": len(PHOTOS),
+                  "clients": (SRC / "projects.body.html").read_text().count("<li data-m"),
+                  "sources": len(list(SRC.glob("*.body.html")))}
+        body = re.sub(r"\{\{n:(\w+)\}\}", lambda m: str(counts[m.group(1)]), body)
         ld = json.dumps(dict(BUSINESS), separators=(",", ":"))
         html = (HEAD.format(title=title.replace("&", "&amp;"), desc=desc, site=SITE, file=file, ld=ld, slug=slug, scripts=SCRIPTS)
                 + HEADER.format(links=links) + "\n" + body + "\n\n" + footer + "\n" + TAIL)

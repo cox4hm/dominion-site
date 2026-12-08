@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About This Prototype | Dominion Contract</title>
+  <meta name="description" content="Why this prototype of a new Dominion Contract website exists, how its floor finder decides, how it changed, and what going live would take.">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About This Prototype | Dominion Contract">
+  <meta property="og:description" content="Why this prototype of a new Dominion Contract website exists, how its floor finder decides, how it changed, and what going live would take.">
+  <meta property="og:image" content="https://cox4hm.github.io/dominion-site/img/og-image.png">
+  <meta property="og:url" content="https://cox4hm.github.io/dominion-site/prototype.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f1f3a">
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Montserrat:wght@300;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    // Page-to-page motion: moving right along the menu slides the new page in from the right, moving left from the left
+    (function () {
+      var order = ["index", "products", "projects", "about", "careers", "contact"];
+      function pos(u) { var m = new URL(u).pathname.match(/([\w-]+)\.html$/), i = m ? order.indexOf(m[1]) : 0; return i < 0 ? order.length : i; }
+      addEventListener("pagereveal", function (e) {
+        var a = window.navigation && navigation.activation;
+        if (!e.viewTransition || !a || !a.from || !a.entry) return;
+        e.viewTransition.types.add(pos(a.entry.url) < pos(a.from.url) ? "back" : "forward");
+      });
+    })();
+  </script>
+  <script type="speculationrules">{"prefetch": [{"where": {"href_matches": "*.html"}, "eagerness": "moderate"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Dominion Contract","description":"Commercial flooring contractor: carpet, resilient, tile, wood and athletic flooring.","foundingDate":"1984","telephone":"+1-757-855-1976","faxNumber":"+1-757-855-8409","email":"receptionist@dominioncontract.com","address":{"@type":"PostalAddress","streetAddress":"7400 Central Business Park Dr.","addressLocality":"Norfolk","addressRegion":"VA","postalCode":"23513","addressCountry":"US"},"areaServed":["Southeastern Virginia","Northeastern North Carolina"],"url":"https://www.dominioncontract.com/","sameAs":["https://www.instagram.com/dominioncontract/","https://www.linkedin.com/company/dominion-contract"]}</script>
+</head>
+<body class="page-prototype">
+<a class="visually-hidden" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Dominion Contract home">
+      <img src="img/mark.svg" alt=""><span><b>DOMINION</b> <i>CONTRACT</i></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="products.html">Products & services</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+      <span class="nav-ink" aria-hidden="true"></span>
+    </nav>
+    <div class="header-cta">
+      <a class="phone" href="tel:7578551976"><small>Call the office</small>757-855-1976</a>
+      <a class="btn btn-amber" href="contact.html#quote">Request a quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">About this prototype</p>
+      <h1>A proposal for a new Dominion Contract website.</h1>
+      <p class="lede">This site is a working prototype built by Harper Cox. It isn't the official Dominion Contract website:
+        the forms don't send anything, and the photos are stock images. Everything about the company comes from its
+        current public site.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>Why it exists</p><h2 id="why-h">A contractor's website has one job: get the right person to call.</h2></div>
+        <p>Facility managers, general contractors and school buyers arrive with a question: do they do our kind of
+          building, which floor should we use, and how do we get a quote? The current site makes them dig for each answer.</p>
+      </div>
+      <div class="compare" data-reveal>
+        <div class="compare-row compare-head"><span>On the current site</span><span>In this prototype</span></div>
+        <div class="compare-row"><p>A generic "Unrivaled Quality Guaranteed" headline over a stock-style photo.</p>
+          <p>The first line says who they serve: commercial floors for Hampton Roads since 1984. <a href="index.html">See the home page</a></p></div>
+        <div class="compare-row"><p>The client list is at the bottom of the Projects page.</p>
+          <p>Sentara, CHKD, ODU and JEB Little Creek right under the headline, and 44 clients you can filter by market. <a href="projects.html">See projects</a></p></div>
+        <div class="compare-row"><p>Products are paragraphs of text, so picking a floor means calling to ask.</p>
+          <p>A five-question floor finder suggests a material and starts a quote with it filled in. <a href="products.html#finder">Try the finder</a></p></div>
+        <div class="compare-row"><p>Phone, email and address are spread across pages, and the logo overlaps the menu.</p>
+          <p>The phone number and a quote button sit in the header on every page, with one contact page for the rest. <a href="contact.html">See contact</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark how" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>How it works</p><h2 id="how-h">Click a step to see what happens.</h2></div>
+        <p>Two parts do the work: the floor finder on the Products page, and the short script that builds every page.
+          The numbers below come from the same code the site runs.</p>
+      </div>
+      <div class="how-route" role="radiogroup" aria-label="Which part">
+        <button type="button" role="radio" aria-checked="true" data-route="finder">The floor finder</button>
+        <button type="button" role="radio" aria-checked="false" data-route="build">How pages are built</button>
+      </div>
+      <ol class="pipe" id="pipe" data-pages="6" data-photos="14" data-clients="44" data-sources="8"></ol>
+      <div class="pipe-detail" id="pipe-detail" aria-live="polite"></div>
+      <noscript><p>Turn on JavaScript to step through the diagram.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="evo-h">
+    <div class="wrap story">
+      <div>
+        <p class="kicker" data-reveal>How it evolved</p>
+        <h2 id="evo-h">Published December 3, then tightened.</h2>
+        <p class="lede" style="margin-top:22px">Each change since the first version came from looking at the site the way a
+          customer would: what's missing, what's unclear, what looks wrong.</p>
+      </div>
+      <div class="timeline dated" data-reveal>
+        <div class="year"><b>Dec 3</b><p><strong>First version published.</strong>Six pages, hand-drawn material swatches,
+          the floor finder and a quote form that fills in the suggested floor.</p></div>
+        <div class="year"><b>Dec 3</b><p><strong>Better gym photos.</strong>The athletic flooring and gym project photos
+          were replaced with a sports hall and an arena that show the floor more clearly.</p></div>
+        <div class="year"><b>Dec 8</b><p><strong>This page.</strong>A plain account of what the prototype is, how the
+          finder decides and what's left to do.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="stand-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>Where it stands</p><h2 id="stand-h">Finished as a prototype. Not yet a real site.</h2></div>
+        <p>Going live is Dominion Contract's decision. If they want to, the list on the right is what it would take.</p>
+      </div>
+      <div class="stand">
+        <article class="card"><h3>Working now</h3><ul>
+          <li>6 pages that work on phones down to 390 px wide</li>
+          <li>The floor finder, with a quote form that arrives filled in</li>
+          <li>44 clients you can filter by market</li>
+          <li>Keyboard access, visible focus, and no motion for visitors who turn it off</li>
+          <li>Hidden from search engines so no one mistakes it for the real site</li></ul></article>
+        <article class="card"><h3>Known limits</h3><ul>
+          <li>Not the official website</li>
+          <li>The quote and job forms don't send anything yet</li>
+          <li>Photos are stock images from Unsplash, marked "Representative photo"</li>
+          <li>Company facts were copied in December 2026 and won't update on their own</li></ul></article>
+        <article class="card navy"><h3>What going live would take</h3><ul>
+          <li>Real job photos: drop them into one folder and rebuild</li>
+          <li>Connect the quote and job forms to the office inbox</li>
+          <li>Point dominioncontract.com at it and let search engines in</li></ul></article>
+      </div>
+      <p class="stand-foot">Designed and built by Harper Cox, James Madison University (Integrated Science and Technology).
+        <a href="https://github.com/cox4hm/dominion-site">Source code on GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><img src="img/mark-light.svg" alt=""><span><b>DOMINION</b> <i>CONTRACT</i></span></a>
+        <p>Commercial flooring for southeastern Virginia and northeastern North Carolina since 1984.</p>
+      </div>
+      <div><h4>Flooring</h4><ul><li><a href="products.html#carpet">Carpet</a></li><li><a href="products.html#resilient-tile">Resilient</a></li>
+        <li><a href="products.html#tile">Tile</a></li><li><a href="products.html#hardwood">Hardwood</a></li><li><a href="products.html#athletic">Athletic</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li>
+        <li><a href="products.html#showroom">Showroom</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:7578551976">757-855-1976</a></li><li>Fax 757-855-8409</li>
+        <li><a href="mailto:receptionist@dominioncontract.com">receptionist@dominioncontract.com</a></li>
+        <li><a href="https://www.instagram.com/dominioncontract/">Instagram</a> · <a href="https://www.linkedin.com/company/dominion-contract">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 Dominion Contract. 7400 Central Business Park Dr., Norfolk, VA 23513.</span>
+      <span class="concept"><a href="prototype.html">Prototype website</a> by Harper Cox. Not the official Dominion Contract website. Photos are stock images from <a href="https://unsplash.com/license">Unsplash</a>, not Dominion projects.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

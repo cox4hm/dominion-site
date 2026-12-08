@@ -30,6 +30,7 @@ site for a regional contractor can look like.
 - **About:** the 1984 to today timeline, values, and the team
 - **Careers:** six openings, each with an Apply button that fills in the application form
 - **Contact:** phone, email, showroom address, hours, map and quote form
+- **About this prototype:** why it exists, a clickable diagram of how the floor finder scores materials and how the pages are built, a dated history, and what going live would take (linked from the footer)
 - **404:** "This floor hasn't been laid yet."
 
 ## Design

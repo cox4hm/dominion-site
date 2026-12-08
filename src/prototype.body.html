@@ -1,0 +1,96 @@
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">About this prototype</p>
+      <h1>A proposal for a new Dominion Contract website.</h1>
+      <p class="lede">This site is a working prototype built by Harper Cox. It isn't the official Dominion Contract website:
+        the forms don't send anything, and the photos are stock images. Everything about the company comes from its
+        current public site.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>Why it exists</p><h2 id="why-h">A contractor's website has one job: get the right person to call.</h2></div>
+        <p>Facility managers, general contractors and school buyers arrive with a question: do they do our kind of
+          building, which floor should we use, and how do we get a quote? The current site makes them dig for each answer.</p>
+      </div>
+      <div class="compare" data-reveal>
+        <div class="compare-row compare-head"><span>On the current site</span><span>In this prototype</span></div>
+        <div class="compare-row"><p>A generic "Unrivaled Quality Guaranteed" headline over a stock-style photo.</p>
+          <p>The first line says who they serve: commercial floors for Hampton Roads since 1984. <a href="index.html">See the home page</a></p></div>
+        <div class="compare-row"><p>The client list is at the bottom of the Projects page.</p>
+          <p>Sentara, CHKD, ODU and JEB Little Creek right under the headline, and {{n:clients}} clients you can filter by market. <a href="projects.html">See projects</a></p></div>
+        <div class="compare-row"><p>Products are paragraphs of text, so picking a floor means calling to ask.</p>
+          <p>A five-question floor finder suggests a material and starts a quote with it filled in. <a href="products.html#finder">Try the finder</a></p></div>
+        <div class="compare-row"><p>Phone, email and address are spread across pages, and the logo overlaps the menu.</p>
+          <p>The phone number and a quote button sit in the header on every page, with one contact page for the rest. <a href="contact.html">See contact</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark how" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>How it works</p><h2 id="how-h">Click a step to see what happens.</h2></div>
+        <p>Two parts do the work: the floor finder on the Products page, and the short script that builds every page.
+          The numbers below come from the same code the site runs.</p>
+      </div>
+      <div class="how-route" role="radiogroup" aria-label="Which part">
+        <button type="button" role="radio" aria-checked="true" data-route="finder">The floor finder</button>
+        <button type="button" role="radio" aria-checked="false" data-route="build">How pages are built</button>
+      </div>
+      <ol class="pipe" id="pipe" data-pages="{{n:pages}}" data-photos="{{n:photos}}" data-clients="{{n:clients}}" data-sources="{{n:sources}}"></ol>
+      <div class="pipe-detail" id="pipe-detail" aria-live="polite"></div>
+      <noscript><p>Turn on JavaScript to step through the diagram.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="evo-h">
+    <div class="wrap story">
+      <div>
+        <p class="kicker" data-reveal>How it evolved</p>
+        <h2 id="evo-h">Published December 3, then tightened.</h2>
+        <p class="lede" style="margin-top:22px">Each change since the first version came from looking at the site the way a
+          customer would: what's missing, what's unclear, what looks wrong.</p>
+      </div>
+      <div class="timeline dated" data-reveal>
+        <div class="year"><b>Dec 3</b><p><strong>First version published.</strong>Six pages, hand-drawn material swatches,
+          the floor finder and a quote form that fills in the suggested floor.</p></div>
+        <div class="year"><b>Dec 3</b><p><strong>Better gym photos.</strong>The athletic flooring and gym project photos
+          were replaced with a sports hall and an arena that show the floor more clearly.</p></div>
+        <div class="year"><b>Dec 8</b><p><strong>This page.</strong>A plain account of what the prototype is, how the
+          finder decides and what's left to do.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="stand-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker" data-reveal>Where it stands</p><h2 id="stand-h">Finished as a prototype. Not yet a real site.</h2></div>
+        <p>Going live is Dominion Contract's decision. If they want to, the list on the right is what it would take.</p>
+      </div>
+      <div class="stand">
+        <article class="card"><h3>Working now</h3><ul>
+          <li>{{n:pages}} pages that work on phones down to 390 px wide</li>
+          <li>The floor finder, with a quote form that arrives filled in</li>
+          <li>{{n:clients}} clients you can filter by market</li>
+          <li>Keyboard access, visible focus, and no motion for visitors who turn it off</li>
+          <li>Hidden from search engines so no one mistakes it for the real site</li></ul></article>
+        <article class="card"><h3>Known limits</h3><ul>
+          <li>Not the official website</li>
+          <li>The quote and job forms don't send anything yet</li>
+          <li>Photos are stock images from Unsplash, marked "Representative photo"</li>
+          <li>Company facts were copied in December 2026 and won't update on their own</li></ul></article>
+        <article class="card navy"><h3>What going live would take</h3><ul>
+          <li>Real job photos: drop them into one folder and rebuild</li>
+          <li>Connect the quote and job forms to the office inbox</li>
+          <li>Point dominioncontract.com at it and let search engines in</li></ul></article>
+      </div>
+      <p class="stand-foot">Designed and built by Harper Cox, James Madison University (Integrated Science and Technology).
+        <a href="https://github.com/cox4hm/dominion-site">Source code on GitHub</a></p>
+    </div>
+  </section>
+</main>
